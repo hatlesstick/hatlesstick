@@ -20,7 +20,7 @@
 
 Full-stack engineer with **5+ years** of experience building **web and mobile products** and the **AI features** inside them, for **web, iOS and Android**.
 
-I build **AI agents that do real work** inside products: they call business logic through tools, answer from documents with sources, and pass automated evals before every release. I also build the **backend they run on**: APIs, a PostgreSQL database with migrations, and per-user data isolation. I write the frontend in Next.js and the mobile apps in React Native (Expo), so the same team ships the AI feature from the database to the screen.
+I build AI assistants that do real work and wait for human approval before they act. I also build the backend they run on, and the web and mobile apps around them, from the database to the screen.
 
 <br>
 
