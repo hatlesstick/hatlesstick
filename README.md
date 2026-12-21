@@ -22,8 +22,6 @@ Full-stack engineer with **5+ years** of experience building **web and mobile pr
 
 I build **AI agents that do real work** inside products: they call business logic through tools, answer from documents with sources, and pass automated evals before every release. I also build the **backend they run on**: APIs, a PostgreSQL database with migrations, and per-user data isolation. I write the frontend in Next.js and the mobile apps in React Native (Expo), so the same team ships the AI feature from the database to the screen.
 
-Main example: [agri-agent](https://github.com/hatlesstick/agri-agent), an AI assistant for field spraying with evals and human approval.
-
 <br>
 
 ## What I bring
