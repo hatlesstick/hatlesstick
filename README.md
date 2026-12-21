@@ -1,11 +1,11 @@
 <h1 align="center">Roman Yatsuniak</h1>
 
 <p align="center">
-  <b>Full-stack and AI engineer</b> · TypeScript · React · Next.js · NestJS · LLM applications
+  <b>Full-stack engineer building AI-powered products</b> · TypeScript · React · Next.js · NestJS
 </p>
 
 <p align="center">
-  I build web and mobile products end to end, and AI features that work in production: agents, retrieval with citations, evals and human approval.
+  I design and ship web and mobile products, and the AI features inside them: assistants that answer from real documents, act through tools, and are tested before release.
 </p>
 
 <p align="center">
@@ -26,12 +26,12 @@ I take end-to-end ownership: architecture, implementation, deployment. Lately mo
 
 ## What I bring
 
-- 🤖 **AI engineering:** tool-using agents, retrieval-augmented answers with cited sources, structured outputs, guardrails against prompt injection
-- 🧪 **Evals and quality:** evals in CI on a mock model, real-model comparisons on quality, cost and latency, decision records for architecture
-- 🛡 **Human-in-the-loop design:** the model proposes, a person approves, every change is audited and scoped to its owner
-- 🏗 **Architecture:** modular backends with explicit boundaries, typed contracts shared between API and clients, ports and adapters around external services
-- 📱 **Web and mobile:** Next.js and React Native (Expo) with one shared language and shared contracts
-- 🔁 **Delivery:** Docker, CI/CD with GitHub Actions, automated deploys with database snapshots and rollback
+- 🤖 **AI assistants in production:** chat features that answer from company documents with sources, call business tools, and return structured data
+- 🧪 **Tested AI:** automated quality checks run on every change, and models are compared on accuracy, cost and speed before choosing one
+- 🛡 **Safe automation:** the AI suggests an action, a person approves it, and every change is logged and limited to the account that owns it
+- 🏗 **Maintainable systems:** clear module boundaries, typed contracts between backend and frontend, and written records of key decisions
+- 📱 **Web and mobile:** Next.js for the web and React Native (Expo) for phones, with shared TypeScript code and types
+- 🔁 **Reliable delivery:** Docker, automated CI/CD with GitHub Actions, and deploys that roll back automatically if a check fails
 
 <br>
 
