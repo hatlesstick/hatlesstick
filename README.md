@@ -1,11 +1,11 @@
 <h1 align="center">Roman Yatsuniak</h1>
 
 <p align="center">
-  <b>Full-stack engineer building web, mobile and AI products</b> · TypeScript · React · Next.js · NestJS
+  <b>Full-stack AI engineer</b> · I build AI agents, backends and the products around them
 </p>
 
 <p align="center">
-  I design and ship web and mobile products, and the AI features inside them: assistants that answer from real documents, act through tools, and are tested before release.
+  I design and ship AI agents that work inside real products: they call business logic through tools, answer from documents with sources, and pass automated tests before every release. I build the backend they run on and the web and mobile apps their users see.
 </p>
 
 <p align="center">
@@ -28,12 +28,12 @@ Main example: [agri-agent](https://github.com/hatlesstick/agri-agent), an AI ass
 
 ## What I bring
 
-- 🤖 **AI assistants in production:** chat features that answer from company documents with sources, call business tools, and return structured data
-- 🧪 **Tested AI:** automated quality checks run on every change, and models are compared on accuracy before choosing one
-- 🛡 **Safe automation:** the AI suggests an action, and a person approves it before anything changes
-- 🏗 **Maintainable systems:** clear module boundaries, typed contracts between backend and frontend, and written records of key decisions
-- 📱 **Web and mobile:** Next.js for the web and React Native (Expo) for phones, both written in TypeScript
-- 🔁 **Reliable delivery:** Docker, automated CI/CD with GitHub Actions, and deploys that roll back automatically if the new version fails its health check
+- 🤖 **I build AI agents that do real work:** they call your business logic through tools, look up data, and explain the result in plain language
+- 🧪 **Agents I can prove work:** every agent is tested with automated evals before release, and models are chosen on measured accuracy, not on hype
+- 🛡 **Humans stay in control:** an agent proposes a change, a person approves it, and every approved change is recorded in an audit log
+- ⚙️ **Backend that carries the AI:** APIs and services with clear module boundaries, a PostgreSQL database with migrations, and data strictly separated per user
+- 📱 **Web and mobile products:** Next.js for the web and React Native (Expo) for phones, both in TypeScript, with the same API behind them
+- 🔁 **Shipped, not just built:** Docker, automated CI/CD with GitHub Actions, and deploys that roll back automatically if the new version fails its health check
 
 <br>
 
