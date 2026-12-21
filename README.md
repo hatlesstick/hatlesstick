@@ -18,9 +18,9 @@
 
 ## About
 
-Full-stack and AI engineer with **5+ years** of experience building web and mobile applications for **web, iOS and Android**.
+Full-stack AI engineer with **5+ years** of experience building web and mobile applications for **web, iOS and Android**.
 
-I take end-to-end ownership: architecture, implementation, deployment. Lately most of that work has been **AI features for real products**: tool-using agents, retrieval over documents with sources, structured outputs and guardrails, measured by evals rather than demos.
+I build **AI agents that do real work** inside products: they call business logic through tools, answer from documents with sources, and pass automated evals before every release. I also build the **backend they run on**: APIs, a PostgreSQL database with migrations, and per-user data isolation. The web and mobile apps your users see are part of the same job.
 
 Main example: [agri-agent](https://github.com/hatlesstick/agri-agent), an AI assistant for field spraying with evals and human approval.
 
