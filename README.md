@@ -1,7 +1,11 @@
 <h1 align="center">Roman Yatsuniak</h1>
 
 <p align="center">
-  <b>Full-stack AI engineer</b> · Frontend · Mobile · Backend · AI agents
+  <b>Full-stack AI engineer</b>
+</p>
+
+<p align="center">
+  I build web, mobile and AI products, from the backend to the screen.
 </p>
 
 <p align="center">
@@ -18,9 +22,9 @@
 
 ## About
 
-Full-stack engineer with **5+ years** of experience building **web and mobile products** and the **AI features** inside them, for **web, iOS and Android**.
+Full-stack AI engineer with **5+ years** of experience building web and mobile products for **web, iOS and Android**.
 
-I build AI assistants that do real work and wait for human approval before they act. I also build the backend they run on, and the web and mobile apps around them, from the database to the screen.
+I build AI assistants that do real work and wait for human approval before they act. I also build the backend they run on and the web and mobile apps around them, from the database to the screen.
 
 <br>
 
